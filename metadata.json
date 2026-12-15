@@ -1,0 +1,6 @@
+{
+  "name": "Linux Desktop Stack Explorer",
+  "description": "Interactive architecture explorer, signal flow simulator, distribution matrix, and editable SVG layer studio for the Linux graphical stack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
